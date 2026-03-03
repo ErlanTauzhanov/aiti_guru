@@ -1,0 +1,246 @@
+.login-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f2f5;
+  padding: 24px;
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px 40px 36px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-logo {
+  margin-bottom: 16px;
+}
+
+.login-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #868e96;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #495057;
+}
+
+.field-wrap {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #dee2e6;
+  border-radius: 8px;
+  background: #fff;
+  transition: border-color 0.18s;
+  overflow: hidden;
+}
+
+.field-wrap:focus-within {
+  border-color: #3B5BDB;
+}
+
+.field-wrap--error {
+  border-color: #e03131 !important;
+}
+
+.field-icon {
+  display: flex;
+  align-items: center;
+  padding: 0 10px 0 12px;
+  flex-shrink: 0;
+}
+
+.field-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 10px 0;
+  font-size: 14px;
+  color: #212529;
+  min-width: 0;
+}
+
+.field-input::placeholder {
+  color: #ced4da;
+}
+
+.field-clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  height: 100%;
+}
+
+.field-clear:hover svg path,
+.field-clear:hover svg ellipse,
+.field-clear:hover svg circle {
+  stroke: #495057;
+}
+
+.field-error {
+  font-size: 12px;
+  color: #e03131;
+}
+
+.login-api-error {
+  background: #fff5f5;
+  border: 1px solid #ffc9c9;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #e03131;
+  text-align: center;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #495057;
+  user-select: none;
+}
+
+.remember-checkbox {
+  display: none;
+}
+
+.remember-custom {
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid #ced4da;
+  border-radius: 4px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, border-color 0.15s;
+  background: #fff;
+}
+
+.remember-checkbox:checked + .remember-custom {
+  background: #3B5BDB;
+  border-color: #3B5BDB;
+}
+
+.remember-checkbox:checked + .remember-custom::after {
+  content: '';
+  display: block;
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(-45deg) translate(1px, -1px);
+}
+
+.login-btn {
+  background: #3B5BDB;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+}
+
+.login-btn:hover:not(:disabled) {
+  background: #2f4ec4;
+}
+
+.login-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2.5px solid rgba(255,255,255,0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.login-or {
+  text-align: center;
+  font-size: 13px;
+  color: #adb5bd;
+  position: relative;
+}
+
+.login-or::before,
+.login-or::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 38%;
+  height: 1px;
+  background: #e9ecef;
+}
+
+.login-or::before { left: 0; }
+.login-or::after { right: 0; }
+
+.login-register {
+  text-align: center;
+  font-size: 13px;
+  color: #868e96;
+}
+
+.login-link {
+  color: #3B5BDB;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
